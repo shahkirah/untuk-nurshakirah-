@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff4f6">
+  <title>Untuk Nurshakirah ♡</title>
+  <style>
+    :root { --rose:#c65f78; --ink:#49343b; --paper:#fffaf9; --pink:#f9e3e8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; color:var(--ink); font-family: Georgia, "Times New Roman", serif;
+      background:linear-gradient(180deg,#fff4f6 0%,#fffaf9 45%,#fcebef 100%);
+    }
+    .hero {
+      min-height:92vh; display:grid; place-items:center; text-align:center;
+      padding:48px 22px; position:relative; overflow:hidden;
+    }
+    .hero:before,.hero:after {
+      content:"♡"; position:absolute; color:#e9b8c4; opacity:.35; font-size:170px;
+    }
+    .hero:before { top:5%; left:5%; transform:rotate(-18deg); }
+    .hero:after { bottom:4%; right:5%; transform:rotate(16deg); }
+    .hero-inner { max-width:720px; position:relative; z-index:1; }
+    .eyebrow { letter-spacing:4px; text-transform:uppercase; color:var(--rose); font:12px Arial,sans-serif; }
+    h1 { font-size:clamp(48px,10vw,86px); line-height:1; margin:22px 0 14px; font-weight:normal; }
+    .subtitle { font-size:clamp(17px,3vw,22px); line-height:1.7; max-width:580px; margin:0 auto 30px; }
+    .button {
+      border:0; border-radius:30px; padding:14px 25px; background:var(--rose);
+      color:white; font:14px Arial,sans-serif; cursor:pointer; text-decoration:none;
+      display:inline-block; transition:transform .2s, background .2s;
+    }
+    .button:hover { transform:translateY(-2px); background:#a94d65; }
+    section { padding:72px 20px; }
+    .wrap { max-width:850px; margin:auto; }
+    h2 { text-align:center; font-size:clamp(30px,6vw,44px); font-weight:normal; margin:0 0 18px; }
+    .intro { text-align:center; font:15px/1.8 Arial,sans-serif; color:#806a71; margin:0 auto 32px; max-width:600px; }
+    .note {
+      background:rgba(255,255,255,.8); border:1px solid #f1d6de; border-radius:22px;
+      padding:clamp(24px,5vw,42px); box-shadow:0 12px 35px #8d53600d;
+      font-size:18px; line-height:1.9;
+    }
+    .note p { margin:0 0 16px; } .note p:last-child { margin-bottom:0; }
+    .memory-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .memory {
+      min-height:180px; border:1px dashed #d99aaa; border-radius:18px; background:#fff;
+      display:grid; place-items:center; text-align:center; padding:18px; color:#9b6876;
+      font:14px/1.6 Arial,sans-serif;
+    }
+    .memory strong { display:block; font:24px Georgia,serif; color:var(--rose); margin-bottom:8px; }
+    .promise { text-align:center; font-size:clamp(23px,4vw,32px); line-height:1.6; padding:25px 8px; }
+    .footer { text-align:center; padding:30px 18px 45px; color:#967b83; font:12px Arial,sans-serif; }
+    #secret { display:none; margin:24px auto 0; max-width:570px; background:#fff; padding:22px; border-radius:18px; line-height:1.8; }
+    @media(max-width:620px) { .memory-grid { grid-template-columns:1fr; } .memory { min-height:130px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Sebuah laman kecil, khas untuk</div>
+      <h1>Nurshakirah ♡</h1>
+      <p class="subtitle">Ada seseorang yang istimewa, dan laman ini dicipta hanya untuk dia.</p>
+      <a class="button" href="#surat">Buka surat kecil ini</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="surat">
+      <div class="wrap">
+        <h2>Untuk awak</h2>
+        <p class="intro">Beberapa baris yang mungkin sederhana, tetapi datang dengan penuh keikhlasan.</p>
+        <div class="note">
+          <p>Assalamualaikum, Nurshakirah.</p>
+          <p>Terima kasih kerana hadir dalam perjalanan hidup saya. Saya mungkin tidak sempurna, tetapi saya akan sentiasa berusaha menjadi seseorang yang lebih baik.</p>
+          <p>Selagi hayat dikandung badan, saya mahu terus menghargai awak, mendoakan yang baik-baik untuk awak dan berada di sisi awak ketika susah mahupun senang.</p>
+          <p>Semoga setiap langkah kita dipermudahkan dan jika diizinkan Allah, semoga ada masa depan yang indah untuk kita.</p>
+          <p>Dengan ikhlas,<br><strong>— [Nama awak]</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:rgba(255,255,255,.45)">
+      <div class="wrap">
+        <h2>Ruang kenangan kita</h2>
+        <p class="intro">Gantikan kotak ini dengan gambar atau kenangan yang awak mahu simpan.</p>
+        <div class="memory-grid">
+          <div class="memory"><div><strong>♡ 01</strong>Gambar kenangan pertama</div></div>
+          <div class="memory"><div><strong>♡ 02</strong>Tempat atau hari istimewa</div></div>
+          <div class="memory"><div><strong>♡ 03</strong>Kenangan yang selalu diingati</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Satu janji</h2>
+        <p class="promise">“Saya tak mampu menjanjikan hidup yang sentiasa sempurna, tetapi saya akan berusaha untuk terus menghargai awak, selagi hayat dikandung badan.”</p>
+        <div style="text-align:center">
+          <button class="button" onclick="document.getElementById('secret').style.display='block'; this.style.display='none';">Ada satu lagi pesanan…</button>
+          <div id="secret">Nurshakirah, semoga awak sentiasa diberi ketenangan, kebahagiaan dan kekuatan dalam setiap perkara yang awak lalui. Jangan lupa bahawa awak sangat dihargai. ♡</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Dibina dengan ikhlas, khas untuk Nurshakirah ♡</footer>
+</body>
+</html>
